@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Zoho CRM Bulk Downloader",
+  "version": "1.0",
+  "description": "Baixa anexos e abre links externos da lista de anexos do Zoho CRM.",
+  "permissions": [
+    "activeTab",
+    "downloads",
+    "scripting",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "host_permissions": [
+    "https://*.zoho.com/*",
+    "https://*.zoho.eu/*",
+    "https://workdrive.zoho.com/*"
+  ]
+}

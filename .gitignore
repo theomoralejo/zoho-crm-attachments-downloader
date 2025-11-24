@@ -1,0 +1,15 @@
+# Backup files
+*.old
+*_old.*
+popup_new.js
+
+# macOS
+.DS_Store
+
+# Chrome extension files
+*.crx
+*.pem
+
+# IDE
+.vscode/
+.idea/
